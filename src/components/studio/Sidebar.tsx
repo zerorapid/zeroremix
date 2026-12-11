@@ -67,10 +67,18 @@ export const Sidebar: React.FC<SidebarProps> = ({
         }`}
       >
         <div className="mb-3 flex items-center justify-between px-2">
-          <div className="flex items-baseline gap-2">
-            <span className="text-[16px] font-bold tracking-tight text-[#1d1d1f]">ZeroStudio</span>
-            <span className="text-[11px] font-medium text-[#6e6e73] tabular-nums">
-              {layouts.length} Layouts
+          <div className="flex items-center gap-2 min-w-0">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 459 120" fill="none" className="h-8 w-auto shrink-0">
+              <defs><style>{`@import url('https://fonts.googleapis.com/css2?family=Geist+Pixel:wght@400;500;600;700&display=swap');`}</style></defs>
+              <g transform="translate(28, 30)">
+                <g transform="translate(0.00, 0.00) scale(2.5000)" color="#FF3300"><path fill="currentColor" d="M4 2H2v8h2zm16 0h2v8h-2zm-6 6h-4V2H4v2h4v4H4v2h4v4H4v2h4v4H4v2h6v-6h4v6h2v-6h4v-2h-4v-4h4V8h-4V2h-2zm-4 6v-4h4v4zM20 2h-4v2h4zM2 14h2v8H2zm14 6h4v2h-4zm6-6h-2v8h2z"/></g>
+              </g>
+              <text x="108" y="78" textAnchor="start" fontFamily="'Geist Pixel', sans-serif" fontSize="54" fontWeight="700" letterSpacing="-1.2">
+                <tspan fill="#09090B">Zero</tspan><tspan fill="#FF3300"> Remix</tspan>
+              </text>
+            </svg>
+            <span className="text-[11px] font-medium text-[#6e6e73] tabular-nums shrink-0">
+              {layouts.length}
             </span>
           </div>
           <button
